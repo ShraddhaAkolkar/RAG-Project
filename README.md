@@ -33,12 +33,3 @@ Python, LangChain, LLM, Vector Search
 **Tech Stack:**  
 Python, LangChain, Streamlit, LLM
 
-
-
----
-
-## 🚀 How to Run Any Project
-
-```bash
-pip install -r requirements.txt
-python app.py
